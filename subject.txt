@@ -1,0 +1,75 @@
+You will build a simple online store with two pages using Angular (frontend) and Node.js + Express (backend)
+
+The store will display 4 products, allow the user to select one, review it, and submit an order.
+
+ 
+
+frontend requirements:
+
+requirements for page 1:
+
+Display 4 products on the page. ( to make your life simple, use the bootstrap card or something similar ) 
+
+Each product must show - this info can come from an API from the node server:
+
+Product name
+
+Image
+
+Price
+
+Description (short)
+
+Each product should have a “Buy” or “Purchase” button.
+
+When the user clicks the button:
+
+Send the selected product to the backend
+
+Navigate the user to Page 2 (Review Page) 
+
+Store the selected product data using:
+
+Service in Angular
+
+OR calling the backend endpoint and retrieving it on Page 2
+
+Requirements for page 2:
+Display the selected product:
+
+Name
+
+Image
+
+Price
+
+Description
+
+Display a Submit Order button.
+
+When the user clicks the button:
+
+Send order data to the backend via POST - I will provide the url
+
+Backend should respond with a confirmation message
+
+On success, display on the screen like Your item will be delivered soon.
+
+ 
+
+backend requirements:
+
+Create a simple Node.js API with Express:
+
+1. GET /api/products
+Returns the list of 4 products in JSON format.
+
+2. POST /api/select-product
+Stores the product the user clicked on. (You can store it in a temporary variable on the server.)
+
+3. GET /api/selected-product
+Returns the last selected product so the review page can load it.
+
+4. POST /api/submit-order
+Receives order data.
+Returns a JSON response: { "message": "Your item will be delivered soon." }
